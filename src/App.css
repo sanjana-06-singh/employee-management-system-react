@@ -1,0 +1,116 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6f9;
+}
+
+.container{
+max-width:900px;
+margin:50px auto;
+background:white;
+padding:30px;
+border-radius:16px;
+box-shadow:0 8px 30px rgba(0,0,0,0.08);
+}
+
+h1{
+text-align:center;
+color:#1e293b;
+margin-bottom:25px;
+}
+
+.form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input{
+padding:12px;
+border:1px solid #d1d5db;
+border-radius:8px;
+font-size:15px;
+}
+
+input:focus{
+border-color:#2563eb;
+outline:none;
+}
+
+.form button{
+background:#2563eb;
+color:white;
+border:none;
+padding:12px;
+border-radius:8px;
+cursor:pointer;
+font-size:15px;
+}
+
+.form button:hover
+
+.employee-list{
+margin-top:25px;
+}
+
+.card{
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:18px;
+
+background:#fafafa;
+
+border-radius:10px;
+
+margin-bottom:12px;
+
+border:1px solid #e5e7eb;
+}
+
+.card h3{
+color:#111827;
+}
+
+.card p{
+color:#6b7280;
+}
+
+.buttons{
+display:flex;
+gap:10px;
+}
+
+.edit{
+background:#f59e0b;
+color:white;
+border:none;
+padding:10px 16px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.edit:hover
+
+.delete{
+background:#dc2626;
+color:white;
+border:none;
+padding:10px 16px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.delete:hover
+
+h2{
+text-align:center;
+margin-top:20px;
+color:#374151;
+}
